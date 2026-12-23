@@ -155,3 +155,7 @@ Install with: `npm install`
 ---
 
 *Simple, beautiful, and easy to maintain roadmap for KairOS development.*
+
+## License
+
+MIT — see [LICENSE](LICENSE).
